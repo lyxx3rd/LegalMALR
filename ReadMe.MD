@@ -2,8 +2,6 @@
 
 This repository contains the official implementation of **LegalMALR**, a framework for Chinese statute retrieval that integrates **multi-agent query understanding** with **LLM-based reranking**.
 
-📄 Paper: https://arxiv.org/abs/2601.17692
-
 ---
 
 ## Overview
@@ -92,12 +90,12 @@ We appreciate your patience and interest in our work.
 If you find this work useful, please cite:
 
 ```bibtex
-@misc{li2026legalmalrmultiagentqueryunderstandingllmbased,
-      title={LegalMALR:Multi-Agent Query Understanding and LLM-Based Reranking for Chinese Statute Retrieval}, 
-      author={Yunhan Li and Mingjie Xie and Gaoli Kang and Zihan Gong and Gengshen Wu and Min Yang},
-      year={2026},
-      eprint={2601.17692},
-      archivePrefix={arXiv},
-      primaryClass={cs.IR},
-      url={https://arxiv.org/abs/2601.17692}, 
+@article{li2026legalmalr,
+  title={LegalMALR: multi-agent query understanding and LLM-based reranking for Chinese statute retrieval},
+  author={Li, Yunhan and Xie, Mingjie and Kang, Gaoli and Gong, Zihan and Wu, Gengshen and Yang, Min},
+  journal={Artificial Intelligence and Law},
+  pages={1--41},
+  year={2026},
+  publisher={Springer}
+}
 ```
